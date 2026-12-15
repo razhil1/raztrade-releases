@@ -19,6 +19,18 @@ Installer downloads for **RazTrade**, a Windows multi-account MetaTrader 5 tradi
 
 DEMO is cyan, LIVE is amber/red and always asks for confirmation. The red **Kill** button in the top bar cancels all pending orders, closes all positions, and locks the account.
 
+## XAUUSD playbook (the author's recommendation)
+
+Don't blindly follow the trend. Trade reversals only when you have confirmation:
+
+1. **Liquidity sweep** — the stop run / liquidity grab comes first.
+2. **CHOCH or BOS confirmation** — market structure actually flips.
+3. **FVG or order-block retest** — enter on the retest, not the break.
+4. **Defined stop-loss** — behind the sweep, no exceptions.
+5. **Maximum 1% risk per trade** — e.g. $250 on a $25,000 account. Set **Max risk / trade %** to 1 and keep **Require SL** on in the Prop Guardian workspace.
+
+This is the author's discretionary process, not financial advice. The same checklist is shown inside the app: **Prop Guardian** workspace and the in-app tour (reopen with the **?** button in the top bar).
+
 ## Staying updated
 
 The app checks this repo on startup and via the **download icon next to the gear** (green dot = update available). Click it to read release notes and install — RazTrade restarts itself. Manual route: download the newest setup from the latest release and run it over your install.
